@@ -1,0 +1,47 @@
+// MODELO: copie este arquivo e troque o nome. O nome do arquivo é o nome do Pal pronto: guerreiro.json vira !darpal Fulano guerreiro
+// Arquivo que começa com _ é ignorado. Só a "especie" é obrigatória: apague as linhas que não quiser.
+// Espécie, passiva e golpe vão pelo id, a primeira coluna dos arquivos pals.txt, passivas.txt e golpes.txt.
+{
+  // aparece na lista do !pals
+  "descricao": "Anubis de combate",
+
+  // pals.txt. No jogo, !pals anubis também mostra o id
+  "especie": "Anubis",
+
+  "nivel": 50,           // 1 a 80. Sem a linha: 1
+  "estrelas": 4,         // a condensação, 0 a 4. Sem a linha: 0
+  "sexo": "Female",      // "Male" (macho) ou "Female" (fêmea). Sem a linha, o jogo sorteia
+  "alfa": false,         // true = o grandão
+  "raro": false,         // true = lucky, o que brilha. Com alfa e raro juntos, o jogo só mostra o lucky
+  "desperto": false,     // true = despertado
+
+  // os IVs, 0 a 100. O que não estiver aqui o jogo sorteia
+  "talentos": { "vida": 100, "ataque": 100, "defesa": 80 },
+
+  // as almas usadas na estátua, 0 a 30. Sem a linha: 0
+  "almas": { "vida": 10, "ataque": 10, "defesa": 10, "trabalho": 0 },
+
+  // até 4, do passivas.txt. [ ] = sem nenhuma. Sem a linha, o jogo sorteia
+  "passivas": ["Legend", "CraftSpeed_up3"],
+
+  // até 3, do golpes.txt. A última coluna de lá diz quais servem em cada Pal. Sem a linha, os que o jogo escolher
+  "golpes": ["Unique_Anubis_GroundPunch", "RockLance", "Apocalypse"],
+
+  // sobe o nível de trabalho, 1 a 10. Só os que a espécie já faz: a última coluna do pals.txt
+  "trabalho": { "Mining": 9 },
+
+  // o mesmo, para todos os que ela faz
+  "trabalho_todos": 8,
+
+  // até 24 letras
+  "apelido": "Faraó",
+
+  // como avisar quem recebeu: "canto", "janela" ou "nao". Sem a linha, o do config.json
+  "aviso": "janela",
+
+  // contar para todos: "tela", "chat" ou "nao". Sem a linha, o do config.json
+  "anuncio": "nao",
+
+  // false = modelo desligado
+  "ativo": true
+}

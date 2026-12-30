@@ -1,0 +1,307 @@
+# golpes.txt: os 300 golpes que dá para escolher. Palworld 1.1.1
+#
+# Um Pal leva até 3. Nos arquivos e na API vai o id, a primeira coluna: "golpes": ["Apocalypse"]. No chat vale também o nome.
+# A última coluna diz quem pode usar: "todos" são os que têm fruta de habilidade; os outros, só as espécies escritas ali.
+#
+# id | português | inglês | quem pode
+
+IcicleThrow                                    | Aguilhão de Nevasca              | Blizzard Spike         | todos
+Apocalypse                                     | Apocalipse                       | Apocalypse             | todos
+Flamethrower                                   | Baforada de Fogo                 | Ignis Breath           | todos
+FrostBreath                                    | Baforada Gélida                  | Crystal Breath         | todos
+RockBeat                                       | Batida de Pedra                  | Rocky Impact           | todos
+FireBall                                       | Bola de Fogo                     | Fire Ball              | todos
+ShadowBall                                     | Bola de Pesadelos                | Nightmare Ball         | todos
+ThunderBall                                    | Bola Trovão                      | Electric Ball          | todos
+PowerBall                                      | Bomba Poderosa                   | Power Bomb             | todos
+WaterBall                                      | Bomba Salpicadora                | Aqua Burst             | todos
+ChargeCanon                                    | Canhão Carregado                 | Charge Cannon          | todos
+AirCanon                                       | Canhão de Ar                     | Air Cannon             | todos
+DragonCanon                                    | Canhão de Dragão                 | Dragon Cannon          | todos
+ThrowRock                                      | Canhão de Pedra                  | Stone Cannon           | todos
+BlastCanon                                     | Canhão de Rajada                 | Blast Cannon           | todos
+DarkCanon                                      | Canhão Negro                     | Dark Cannon            | todos
+GhostFlame                                     | Chama de Espíritos               | Spirit Flame           | todos
+AcidRain                                       | Chuva Ácida                      | Acid Rain              | todos
+ThunderRain                                    | Chuva de Trovão                  | Thunder Rain           | todos
+BubbleShower                                   | Chuva de Veneno                  | Poison Shower          | todos
+Eruption                                       | Chuva Vulcânica                  | Volcanic Rain          | todos
+Commet                                         | Cometa                           | Comet Strike           | todos
+HydroPump                                      | Corrente Hídrica                 | Hydro Laser            | todos
+IceBlade                                       | Cortador de Gelo                 | Icicle Cutter          | todos
+WindCutter                                     | Cortador de Vento                | Wind Cutter            | todos
+SpecialCutter                                  | Cortador Múltiplo                | Multicutter            | todos
+MudShot                                        | Disparo de Lama                  | Bog Blast              | todos
+PoisonShot                                     | Disparo de Veneno                | Poison Blast           | todos
+SeaGush                                        | Erupção de Colunas de Água       | Geyser Gush            | todos
+DarkPulse                                      | Espalhamento de Escuridão        | Umbral Surge           | todos
+DragonWave                                     | Estouro de Dragão                | Dragon Burst           | todos
+Tremor                                         | Estouro de Rochas                | Rockburst              | todos
+DarkWave                                       | Estouro de Sombras               | Shadow Burst           | todos
+HolyBlast                                      | Estouro Sagrado                  | Holy Burst             | todos
+SelfDestruct                                   | Explosão Suicida                 | Implode                | todos
+Thunderbolt                                    | Faísca Relâmpago                 | Lightning Bolt         | todos
+TriSpark                                       | Faísca Tripla                    | TriSpark               | todos
+FlareArrow                                     | Flecha de Fulgor                 | Flare Arrow            | todos
+DarkArrow                                      | Flecha Negra                     | Dark Arrow             | todos
+FireSeed                                       | Fogo Fendido                     | Spirit Fire            | todos
+DarkLegion                                     | Fogo-Fátuo Negro                 | Dark Whisp             | todos
+ReflectiveShuriken                             | Folha Refletora                  | Reflect Leaf           | todos
+FlameFunnel                                    | Funil de Chamas                  | Flame Funnel           | todos
+ThunderFunnel                                  | Funil de Plasma                  | Plasma Funnel          | todos
+SandTwister                                    | Furacão de Areia                 | Sand Twister           | todos
+IceAge                                         | Geada Absoluta                   | Absolute Frost         | todos
+LightningStrike                                | Golpe Relâmpago                  | Lightning Strike       | todos
+Psychokinesis                                  | Gravidade Psíquica               | Psycho Gravity         | todos
+HydroSlicer                                    | Hidrofatiador                    | Hydro Slicer           | todos
+BlizzardLance                                  | Iceberg                          | Iceberg                | todos
+Inferno                                        | Inferno                          | Ignis Rage             | todos
+AquaJet                                        | Jato de Água                     | Hydro Jet              | todos
+DiversionLaser                                 | Jato Pressurizado                | Torrential Blast       | todos
+AirBlade                                       | Lâmina de Ar                     | Air Blade              | todos
+RockLance                                      | Lança de Rocha                   | Rock Lance             | todos
+ThunderSpear                                   | Lança do Trovão                  | Thunder Spear          | todos
+LockonLaser                                    | Laser Certeiro                   | Lock-on Laser          | todos
+DarkLaser                                      | Laser Negro                      | Dark Laser             | todos
+LineGeyser                                     | Linha de Salpicos                | Splash                 | todos
+IcicleLine                                     | Linha de Sincelos                | Icicle Line            | todos
+DragonMeteor                                   | Meteoro de Dragão                | Dragon Meteor          | todos
+SeedMachinegun                                 | Metralhadora de Sementes         | Seed Machine Gun       | todos
+SeedMine                                       | Mina de Sementes                 | Seed Mine              | todos
+IceMissile                                     | Míssil de Gelo                   | Ice Missile            | todos
+ElecWave                                       | Onda de Choque                   | Shockwave              | todos
+FlameWall                                      | Parede de Chamas                 | Flame Wall             | todos
+IceWall                                        | Parede de Gelo                   | Freeze Wall            | todos
+WallSplash                                     | Parede de Salpicos               | Curtain Splash         | todos
+RipTide                                        | Pico Aquático                    | Aqua Surge             | todos
+IciclePierce                                   | Projétil de Sincelo              | Icicle Bullet          | todos
+DiamondFall                                    | Queda de Diamantes               | Diamond Rain           | todos
+BeamSlicer                                     | Raio Fatiador                    | Beam Slicer            | todos
+StoneShotgun                                   | Rajada de Pedra                  | Stone Blast            | todos
+WindBurst                                      | Rajada de Vento                  | Wind Burst             | todos
+HyperBeam                                      | Rajada Pal                       | Pal Blast              | todos
+SolarBeam                                      | Rajada Solar                     | Solar Blast            | todos
+DragonBreath                                   | Sopro de Dragão                  | Dragon Breath          | todos
+FlareTornado                                   | Tempestade de Fulgor             | Flare Storm            | todos
+ThunderStorm                                   | Tempestade de Trovões            | Thunderstorm           | todos
+WaterGun                                       | Tiro Aquático                    | Aqua Gun               | todos
+BubbleShot                                     | Tiro de Bolha                    | Bubble Blast           | todos
+SpreadPulse                                    | Tiro de Faísca                   | Spark Blast            | todos
+FireBlast                                      | Tiro de Fogo                     | Ignis Blast            | todos
+PowerShot                                      | Tiro de Poder                    | Power Shot             | todos
+GravityShot                                    | Tiro Sombrio                     | Dark Shot              | todos
+SandTornado                                    | Tornado de Areia                 | Sand Tornado           | todos
+GrassTornado                                   | Tornado de Grama                 | Grass Tornado          | todos
+RangeThunder                                   | Trovão a Todo Alcance            | All Range Thunder      | todos
+LineThunder                                    | Trovão Linear                    | Lightning Streak       | todos
+ThreeThunder                                   | Trovão Triplo                    | Tri-Lightning          | todos
+CrossWind                                      | Vento Cruzado                    | Crosswind              | todos
+RootAttack                                     | Vinha Espinhosa                  | Spine Vine             | todos
+RootLance                                      | Vinhas em Círculo                | Circle Vine            | todos
+Unique_BlueSkyDragon_Tossin                    | Acometida do Dragão das Águas    | Hydra Charge           | BlueSkyDragon
+Unique_Sekhmet_SomersaultScratch               | Arranhão Acrobático              | Somersault Scratch     | Sekhmet
+Unique_Sekhmet_RollingScratch                  | Arranhão Rolante                 | Rolling Scratch        | Sekhmet
+Unique_RedArmorBird_TriplePeck                 | Arranque com Bico                | Rush Beak              | RedArmorBird
+Unique_MummyPal_MummyAttack                    | Arranque da Múmia                | Mummy Rush             | MummyPal
+Unique_IceDeer_IceHorn                         | Arranque de Chifres Gélidos      | Freezing Charge        | IceDeer
+Unique_GrassMinotaur_Ice_BullRush_Lower        | Arranque de Neve                 | Snow Rush              | GrassMinotaur_Ice
+Unique_GrassMinotaur_Ice_BullRush              | Arranque de Neve Furioso         | Raging Snow Rush       | GrassMinotaur_Ice
+Unique_GrassRabbitMan_GrassRoundKick           | Arranque de Perna Giratória      | Leaping Roundhouse     | GrassRabbitMan
+Unique_GrassMinotaur_BullRush_Lower            | Arranque Táureo                  | Bull Rush              | GrassMinotaur
+Unique_GrassMinotaur_BullRush                  | Arranque Táureo Furioso          | Raging Bull Rush       | GrassMinotaur
+Unique_IceHorse_IceBladeAttack                 | Asas de Cristal                  | Crystal Wing           | IceHorse, IceHorse_Dark
+Unique_LegendDeer_RadiantWingRush              | Asas Divinas                     | Divine Wing            | LegendDeer
+Unique_IceHorse_Dark_DarkBladeAttack           | Asas Negras                      | Dark Wing              | IceHorse_Dark
+Unique_PurpleSpider_SpiderRaid                 | Assalto Aranha                   | Webstrike Impact       | PurpleSpider
+Unique_DarkCrow_TelePoke                       | Assalto Fantasma                 | Phantom Peck           | DarkCrow
+Unique_QueenBee_SpinLance                      | Ataque Giratório                 | Spinning Staff         | QueenBee
+Unique_HawkBird_Storm                          | Ataque Tornado                   | Tornado Attack         | HawkBird
+SelfExplosion                                  | Autodestruição Megaton           | Megaton Implode        | ColorfulBird
+Unique_BlackMetalDragon_FirePunch              | Baforada com Soco                | Firefist Breathstorm   | BlackMetalDragon
+RadiantBarrage                                 | Barragem Radiante                | Radiant Barrage        | LegendDeer, SaintCentaur, WhiteDeer
+Unique_Yeti_Grass_GrassBall                    | Boliche de Grama                 | Lawn Bowling           | Yeti_Grass
+Unique_Yeti_SnowBall                           | Boliche de Neve                  | Snow Bowling           | Yeti
+Unique_GrassGolem_RocketPunch                  | Braço-Foguete                    | Rocket Arm             | GrassGolem, GrassGolem_Dark
+Unique_GrassGolem_ArmCannon                    | Canhão de Raízes                 | Root Cannon            | GrassGolem
+Unique_LanternButler_LanternFlame              | Chama de Lampião                 | Lantern Flame          | LanternButler
+Unique_BlueSkyDragon_SweepBreath               | Chama do Dragão Azul             | Azure Dracoflare       | BlueSkyDragon
+Unique_FlameBuffalo_FlameHorn                  | Chifre Ardente                   | Blazing Horn           | FlameBuffalo
+Unique_Deer_Ground_DirtyHorn                   | Chifre de Lama                   | Mud Horn               | Deer_Ground
+Unique_HerculesBeetle_BeetleTackle             | Chifre Giga                      | Giga Horn              | HerculesBeetle, HerculesBeetle_Ground
+Unique_Kirin_LightningTackle                   | Choque Vendaval                  | Lightning Gale         | Kirin
+Unique_TropicalOstrich_DashKick                | Chute Rápido                     | Dash Kick              | TropicalOstrich
+Unique_KingWhale_HomingBubble                  | Chuva de Bolhas                  | Bubble Rain            | KingWhale
+CommetRain                                     | Chuva de Meteoros                | Meteorain              | BlueSkyDragon, DarkMechaDragon, GhostDragon, GhostDragon_Fire, JetDragon, KingBahamut_Dragon, ThunderDragonMan
+Unique_LegendDeer_WarpPillarBurst              | Chuva Sacra                      | Sacred Rain            | LegendDeer
+Unique_FlowerDinosaur_Whip                     | Colisão Botânica                 | Botanical Smash        | FlowerDinosaur, FlowerDinosaur_Electric
+Unique_SakuraSaurus_SideTackle                 | Colisão de Corpo                 | Muscle Slam            | SakuraSaurus, SakuraSaurus_Water
+Unique_FlowerDinosaur_Electric_ThunderWhip     | Colisão Relâmpago                | Lightning Smash        | FlowerDinosaur_Electric
+Unique_GrimGirl_BrutalMachete                  | Combo de Rancor                  | Grudge Barrage         | GrimGirl
+Unique_Gorilla_GroundPunch                     | Combo Terrestre do Gorila        | Ground Pound           | Gorilla, Gorilla_Ground
+Unique_Gorilla_Ground_EarthPunch               | Combo Trepidante do Gorila       | Rumble Combo           | Gorilla_Ground
+Unique_JetDragon_JumpBeam                      | Cometa de Raio                   | Beam Comet             | JetDragon
+Unique_GhostBeast_Tossin                       | Corrida de Espíritos             | Spirit Dash            | GhostBeast
+Unique_GoldenHorse_StoneDash                   | Corrida Esmagadora               | Crash Dash             | GoldenHorse
+Unique_FeatherOstrich_Tossin                   | Corrida Terrestre                | Earth Dash             | FeatherOstrich
+RaidCutter                                     | Cortador de Assalto              | Raid Cutter            | PandaGirl
+Unique_WingGolem_Fire_FlameCutter              | Cortador de Chamas               | Flame Cutter           | WingGolem_Fire
+Unique_WingGolem_RoundCutter                   | Cortador de Chão                 | Ground Cutter          | WingGolem
+Unique_GhostDragon_TailSlash                   | Corte de Cauda                   | Tail Slash             | GhostDragon, GhostDragon_Fire
+Unique_Anubis_LowRoundKick                     | Corte de Perna Giratória         | Spinning Roundhouse    | Anubis
+Unique_DarkMechaDragon_BeamSlash               | Corte de Raio                    | Beam Slash             | DarkMechaDragon
+Unique_SamuraiDog_DashSlash                    | Corte Tenaz                      | Persistent Slash       | SamuraiDog
+Unique_VolcanoDragon_Ice_IcicleSpit            | Cuspe de Gelo                    | Ice Spit               | VolcanoDragon_Ice
+Unique_VolcanoDragon_MagmaSpit                 | Cuspe de Magma                   | Magma Spit             | VolcanoDragon
+Unique_IceCrocodile_SpitAttack                 | Cuspida Indiscriminada           | Chaotic Spray          | IceCrocodile
+Unique_MonochromeQueen_BalletJump              | Dança de Plumas Negras           | Black Quilled Ballet   | MonochromeQueen
+Unique_FlowerPrince_PoisonGasDance             | Dança Venenosa                   | Toxic Dance            | FlowerPrince
+Unique_CaptainPenguin_BodySlide                | Deslizada do Capitão             | Emperor Slide          | CaptainPenguin
+Unique_CaptainPenguin_Black_BodySlide_Electric | Deslizada do Trovão              | Thunderslide           | CaptainPenguin_Black
+Unique_SnakeGirl_SnakeShot                     | Dispersão de Peçonha             | Poison Scatter         | SnakeGirl
+Unique_BlackGriffon_TackleLaser                | Divino Desastre                  | Divine Disaster        | BlackGriffon
+Unique_BlackGriffon_TackleLaser2               | Divino Desastre II               | Divine Disaster II     | BlackGriffon
+DoubleIcicleThrow                              | Duplo Aguilhão de Nevasca        | Double Blizzard Spike  | IceHorse, IceHorse_Dark, SnowTigerBeastman
+Unique_ChickenPal_ChickenPeck                  | Empurrão de Galinha              | Chicken Rush           | ChickenPal, ChickenPal_Gold
+Unique_Alpaca_Tackle                           | Empurrão Fofo                    | Fluffy Tackle          | Alpaca
+Unique_WeaselDragon_FlyingTackle               | Empurrão Foguete                 | Rocket Slam            | WeaselDragon, WeaselDragon_Fire
+Unique_SakuraSaurus_Water_SplashTackle         | Empurrão Salpicador              | Splash Tackle          | SakuraSaurus_Water
+DarkBall                                       | Esfera Negra                     | Dark Ball              | Bastet, BlackGriffon, CandleGhost, CatBat, CatMage, CatVampire, DarkCrow, DreamDemon, GhostBeast, GhostBlackCat, GhostRabbit, GrimGirl, HadesBird, HoodGhost, IceHorse_Dark, LanternButler, LilyQueen_Dark, LizardMan, MummyPal, MysteryMask, NegativeKoala, NegativeOctopus, NightBlueHorse, NightFox, OniGhostGirl, Werewolf, WizardOwl
+Unique_Anubis_GroundPunch                      | Esmagador de Chão                | Ground Smash           | Anubis
+Unique_KingBahamut_AirCrash                    | Esmagamento Magno                | Magna Crush            | KingBahamut_Dragon
+Unique_ClownRabbit_TrickShow                   | Espetáculo de Truques            | Trickster Show         | ClownRabbit
+Unique_Mothman_GiantSpore                      | Esporo Gigante                   | Giant Spore            | Mothman
+Unique_RockBeast_RockHorn                      | Estouro de Chifre                | Horn Burst             | RockBeast
+Unique_Mothman_SporeScatter                    | Estouro de Esporos               | Spore Burst            | Mothman
+Unique_VolcanicMonster_Ice_IceAttack           | Estouro de Geada                 | Frost Burst            | VolcanicMonster_Ice
+Unique_RockBeast_Ice_IceHorn                   | Estouro de Gelo                  | Ice Burst              | RockBeast_Ice
+Unique_VolcanicMonster_MagmaAttack             | Explosão Vulcânica               | Volcanic Burst         | VolcanicMonster
+Unique_NightLady_WarpBeam                      | Florescência de Pesadelo         | Nightmare Bloom        | NightLady_Dark
+Unique_LotusDragon_LotusBloom                  | Florescer dos Nenúfares          | Lotus Bloom            | LotusDragon
+Unique_SifuDog_Counter                         | Foco Total                       | Wholehearted Stance    | SifuDog
+Unique_SheepBall_Roll                          | Fofura Rolante                   | Roly Poly              | SheepBall
+Unique_MoonQueen_IceMoonBlade                  | Fulgor da Lua Gélida             | Seigetsu Flash         | MoonQueen
+Unique_FairyDragon_FairyTornado                | Furacão Místico                  | Mystic Whirlwind       | FairyDragon, FairyDragon_Water
+Unique_AmaterasuWolf_FireCharge                | Furinkazan                       | Daring Flames          | AmaterasuWolf
+Unique_NightBlueHorse_Neutral_Tossin           | Galope do Cavalo Prateado        | Silver Steed           | NightBlueHorse_Neutral
+Unique_NightBlueHorse_Tossin                   | Galope do Cavalo Soturno         | Spectral Steed         | NightBlueHorse
+Unique_Deer_PushupHorn                         | Gancho com Chifre                | Antler Uppercut        | Deer, Deer_Ground
+Unique_ScorpionMan_Erectric_UpperThunder       | Gancho de Trovão                 | Thunder Uppercut       | ScorpionMan_Electric
+Unique_WhiteTiger_IceScratch                   | Garra de Nevasca                 | Blizzard Claw          | WhiteTiger
+Unique_Werewolf_Ice_SnowScratch                | Garra de Neve                    | Snow Claw              | Werewolf_Ice
+Unique_WhiteTiger_Ground_IronScratch           | Garra de Pedra                   | Stone Claw             | WhiteTiger_Ground
+Unique_Baphomet_SwallowKite                    | Garra do Fogo Infernal           | Hellfire Claw          | Baphomet, Baphomet_Dark
+Unique_DarkAlien_JumpScractch                  | Garra Maligna                    | Evil Slash             | DarkAlien
+Unique_Baphomet_Dark_DarkKite                  | Garra Pesadelo                   | Nightmare Claw         | Baphomet_Dark
+Unique_ElecPanda_ElecScratch                   | Garra Relâmpago                  | Lightning Claw         | ElecPanda
+Unique_SnowTigerBeastman_TrampleSlash          | Garras Ferozes de Gelo           | Frost Talon            | SnowTigerBeastman
+Unique_Eagle_GlidingNail                       | Garras Planadoras                | Gale Claw              | Eagle
+Unique_DrillGame_ShellAttack                   | Giro de Casco                    | Shell Spin             | DrillGame
+Unique_TentacleTurtle_HydroSpin                | Giro Hídrico                     | Hydro Spin             | TentacleTurtle, TentacleTurtle_Ground
+WindEdge                                       | Gume de Vento                    | Wind Edge              | HerculesBeetle_Ground, MushroomLady, PandaGirl, PinkRabbit_Grass, RedFlowerBird, TropicalOstrich
+Unique_Ronin_Iai                               | Iai-kiri                         | Iaigiri                | Ronin, Ronin_Dark
+Unique_KingBahamut_ArmSmash                    | Impacto de Braço                 | Brawn Impact           | KingBahamut, KingBahamut_Dragon
+Unique_Grassmammoth_Earthquake                 | Impacto Terrestre                | Earth Impact           | GrassMammoth, GrassMammoth_Ice
+Unique_Anubis_Tackle                           | Impulso de Força                 | Forceful Charge        | Anubis
+Unique_FireKirin_Tackle                        | Investida de Chamas              | Ignis Charge           | FireKirin
+Unique_ElecSnail_ShellCharge                   | Investida de Concha              | Shell Charge           | ElecSnail, ElecSnail_Ground
+Unique_WhiteShieldDragon_ShieldTackle          | Investida de Égide               | Aegis Charge           | WhiteShieldDragon
+Unique_KingWhale_WaveTackle                    | Investida de Tsunâmi             | Tidal Charge           | KingWhale
+Unique_Boar_Tackle                             | Investida Javali                 | Reckless Charge        | Boar
+Unique_FireKirin_Dark_DarkTossin               | Investida Negra                  | Dark Charge            | FireKirin_Dark
+Unique_BlueThunderHorse_Tossin                 | Investida Relâmpago              | Flash Charge           | BlueThunderHorse
+Unique_ThunderDog_Ice_KoriShorai               | Invocar Neve                     | Frostcall              | ThunderDog_Ice
+Unique_ThunderDog_InazumaShorai                | Invocar Raio                     | Beckon Lightning       | ThunderDog
+Unique_ThunderDragonMan_ThunderSwordAttack     | Keravnos                         | Kerauno                | ThunderDragonMan
+Unique_MoonQueen_MoonBlade                     | Lâmina da Lua Pálida             | Seigetsu Blade         | MoonQueen
+Unique_KingWhale_AquaBlade                     | Lâmina Marinha                   | Aqua Blade             | KingWhale
+Unique_BlackCentaur_TwoSpearRushes             | Lampejo da Lança Dupla           | Twin Spears            | BlackCentaur
+Unique_SaintCentaur_OneSpearRushes             | Lampejo da Lança Única           | Spear Thrust           | SaintCentaur
+Unique_BlueThunderHorse_FlashDash              | Lampejo de Faísca                | Bolt Blink             | BlueThunderHorse
+Unique_SoldierBee_NeedleLance                  | Lança de Agulha                  | Needle Spear           | SoldierBee
+Unique_VolcanoDragon_Ice_IceLaser              | Laser de Gelo                    | Ice Laser              | VolcanoDragon_Ice
+Unique_VolcanoDragon_VolcanicLaser             | Laser de Magma                   | Magma Laser            | VolcanoDragon
+ShokeiLaser                                    | Laser Executor                   | Lethal Laser           | ElecPanda, ScorpionMan_Electric
+Unique_DarkMechaDragon_FunnelLaser             | Laser Ômega                      | Omega Laser            | DarkMechaDragon
+Unique_PoseidonOrca_TorrentLaser               | Laser Ultrassônico               | Thalassonic Laser      | PoseidonOrca
+Unique_LegendDeer_RadiantPurge_Otomo           | Luz da Purificação               | Purifying Light        | LegendDeer
+Unique_SnowTigerBeastman_SnowImpact            | Manto de Gelo Devastador         | Glacial Impact         | SnowTigerBeastman
+CreepingBubble                                 | Marcha de Bolhas                 | Creeping Bubbles       | KingWhale
+Unique_ThunderBird_Ice_SnowStrom               | Mergulho de Gelo                 | Glacial Plunge         | ThunderBird_Ice
+Unique_ThunderBird_ThunderStorm                | Mergulho Relâmpago               | Lightning Dive         | ThunderBird
+Unique_DarkMechaDragon_WarpComet               | Meteoro Cósmico                  | Cosmic Meteor          | DarkMechaDragon
+StarMine                                       | Mina Estelar                     | Star Mine              | JetDragon, LilyQueen_Dark, MoonChild, MoonQueen
+Unique_DomeArmorDragon_ExplosiveMissile        | Mísseis Explosivos               | Missile Burst          | DomeArmorDragon
+SelfDestruct_Bee                               | Não Seja Abelhudo                | Bee Quiet              | SoldierBee
+Unique_StuffedShark_HiddenWeapon               | Nervoso no Gatilho               | Trigger Happy          | StuffedShark, StuffedShark_Fire
+Unique_BirdDragon_Ice_IceBreath                | Nevasca Voadora                  | Tempest Blizzard       | BirdDragon_Ice
+PoisonFog                                      | Névoa de Veneno                  | Poison Fog             | BadCatgirl, BerryGoat_Dark, BlueberryFairy, CuteButterfly, PurpleSpider, SnakeGirl, VioletFairy
+Unique_WhiteDeer_Dark_DarkPillar               | Nova Escura                      | Dark Nova              | WhiteDeer_Dark
+Unique_WhiteDeer_HolyPillar                    | Nova Sagrada                     | Holy Nova              | WhiteDeer
+Unique_Horus_PerfectStorm                      | Onda Intensa da Fênix Flamejante | Raging Flame Wave      | Horus
+Unique_Horus_Water_AquaStorm                   | Onda Marinha da Fênix            | Phoenix Tide           | Horus_Water
+Unique_Horus_FlareBird                         | Onda Voadora da Fênix            | Phoenix Flare          | Horus
+Unique_FlowerPrince_PoisonGasTackle            | Passeio Venenoso                 | Poison Promenade       | FlowerPrince
+Unique_NightBlueHorse_DeathStep                | Passo Letal                      | Lethal Step            | NightBlueHorse
+Unique_NightBlueHorse_Neutral_AirStep          | Passo Real                       | Royal Step             | NightBlueHorse_Neutral
+Unique_DarkMechaDragon_SetFunnel               | Peças Satélite                   | Satellite Bit          | DarkMechaDragon
+Unique_LeafMomonga_SomerSault                  | Pirueta de Folha                 | Konoha Flip            | LeafMomonga
+Unique_SumoDog_SumoStomp                       | Pisada de Sumô                   | Sumo Stomp             | SumoDog
+Unique_RedFlowerBird_JumpKick                  | Pisada Floral                    | Flower Stomp           | RedFlowerBird
+Unique_ThunderDragonMan_NumerousSwordAttack    | Polikeravnos                     | Polykeraunos           | ThunderDragonMan
+Unique_CubeTurtle_CubePress                    | Prensa de Pedra                  | Cube Press             | CubeTurtle
+Unique_NaughtyCat_CatPress                     | Prensa Felina                    | Cat Press              | NaughtyCat
+Unique_KingAlpaca_BodyPress                    | Prensa Real                      | Kingly Slam            | KingAlpaca, KingAlpaca_Ice
+Unique_KingAlpaca_Ice_IcePress                 | Prensa Regelante                 | Frozen Press           | KingAlpaca_Ice
+Unique_CubeTurtle_Neutral_HolyPress            | Prensa Sagrada                   | Holy Press             | CubeTurtle_Neutral
+Unique_Garm_Bite                               | Presa Selvagem                   | Fierce Fang            | Garm
+Unique_Manticore_InfernoStrike                 | Presa Vulcânica                  | Volcanic Fang          | Manticore, Manticore_Dark
+Unique_Garm_BiteV2                             | Presas Duplas                    | Double Fang            | Garm
+Unique_GuardianDog_BiteV2                      | Presas Duplas                    | Double Fang            | GuardianDog
+Unique_AmaterasuWolf_Dark_BiteV2               | Presas Duplas (Escuridão)        | Double Fang (Dark)     | AmaterasuWolf_Dark
+Unique_BlackPuppy_BiteV2                       | Presas Duplas (Escuridão)        | Double Fang (Dark)     | BlackPuppy, BlackPuppy_Ice
+Unique_AmaterasuWolf_BiteV2                    | Presas Duplas (Fogo)             | Double Fang (Fire)     | AmaterasuWolf
+Unique_ThunderDog_Ice_BiteV2                   | Presas Duplas (Gelo)             | Double Fang (Ice)      | ThunderDog_Ice
+Unique_ElecPomeranian_BiteV2                   | Presas Duplas (Raio)             | Double Fang (Electric) | ElecPomeranian
+Unique_ThunderDog_BiteV2                       | Presas Duplas (Raio)             | Double Fang (Electric) | ThunderDog
+Unique_GoldenHorse_BiteV2                      | Presas Duplas (Terra)            | Double Fang (Ground)   | GoldenHorse
+Unique_SamuraiDog_BiteV2                       | Presas Duplas (Terra)            | Double Fang (Ground)   | SamuraiDog
+Unique_GuardianDog_Bite                        | Presas Selvagens                 | Fierce Fang            | GuardianDog
+Unique_AmaterasuWolf_Dark_Bite                 | Presas Selvagens (Escuridão)     | Fierce Fang (Dark)     | AmaterasuWolf_Dark
+Unique_BlackPuppy_Bite                         | Presas Selvagens (Escuridão)     | Fierce Fang (Dark)     | BlackPuppy, BlackPuppy_Ice
+Unique_AmaterasuWolf_Bite                      | Presas Selvagens (Fogo)          | Fierce Fang (Fire)     | AmaterasuWolf
+Unique_ThunderDog_Ice_Bite                     | Presas Selvagens (Gelo)          | Fierce Fang (Ice)      | ThunderDog_Ice
+Unique_ElecPomeranian_Bite                     | Presas Selvagens (Raio)          | Fierce Fang (Electric) | ElecPomeranian
+Unique_ThunderDog_Bite                         | Presas Selvagens (Raio)          | Fierce Fang (Electric) | ThunderDog
+Unique_GoldenHorse_Bite                        | Presas Selvagens (Terra)         | Fierce Fang (Ground)   | GoldenHorse
+Unique_SamuraiDog_Bite                         | Presas Selvagens (Terra)         | Fierce Fang (Ground)   | SamuraiDog
+Unique_LilyQueen_LilyHealing                   | Proteção da Fertilidade          | Bountiful Protection   | LilyQueen
+ThreeCommet                                    | Queda de Cometa                  | Comet Barrage          | GhostDragon, MoonChild
+Unique_DarkMechaDragon_ConvergentBeam          | Raio Astral                      | Astral Ray             | DarkMechaDragon
+Unique_NightLady_WarpBeam_Straight             | Raio de Pesadelo                 | Nightmare Ray          | NightLady
+Unique_MoonQueen_MoonBeam                      | Raio Lunar                       | Moonlight Beam         | MoonQueen
+Unique_GhostDragon_PhosphorousBeam             | Raio Refulgente                  | Blazing Beam           | GhostDragon, GhostDragon_Fire
+Unique_GrassGolem_Dark_DarkArmCannon           | Raiz Escura                      | Dark Root              | GrassGolem_Dark
+Unique_BlueSkyDragon_DrainStorm                | Redemoinho Cataclísmico          | Celestial Vortex       | BlueSkyDragon
+Unique_MysteryMask_LifeSteal                   | Roubo de Alma                    | Soul Drain             | MysteryMask
+Unique_IceNarwhal_JumpingHorn                  | Salto Alto                       | High Breach            | IceNarwhal, IceNarwhal_Fire
+Unique_DarkScorpion_Pierce                     | Salto de Ferroada                | Jumping Stinger        | DarkScorpion, DarkScorpion_Ground
+Unique_Werewolf_Scratch                        | Salto de Garra                   | Jumping Claw           | Werewolf
+Unique_KingWhale_Breaching                     | Salto Grandioso                  | Grand Breach           | KingWhale
+Unique_PandaGirl_RapidKick                     | Sequência de Chutes Giratórios   | Rapid Kick             | PandaGirl
+Unique_Umihebi_Fire_FireWindingTackle          | Serpente Magmática               | Magma Serpent          | Umihebi_Fire
+Unique_Umihebi_WindingTackle                   | Serpente Oceânica                | Slither Slam           | Umihebi
+Unique_PinkCat_CatPunch                        | Soco Incessante                  | Punch Flurry           | PinkCat
+Unique_GrassPanda_MusclePunch                  | Soco Musculoso                   | Crushing Punch         | GrassPanda
+Unique_GrassPanda_Electric_ElectricPunch       | Soco Rajada                      | Blast Punch            | GrassPanda_Electric
+Unique_Plesiosaur_LongBreath                   | Sopro Longo                      | Deep Breath            | Plesiosaur
+Unique_BirdDragon_FireBreath                   | Sopro Voador                     | Flame Breath           | BirdDragon
+Unique_ElecPanda_GatlingAttack                 | Tanque Pesado Elétrico           | Heavy Thunder Tank     | ElecPanda
+Unique_RobinHood_BowSnipe                      | Tiro de Emboscada                | Focus Shot             | RobinHood, RobinHood_Ground
+Unique_FengyunDeeper_CloudTempest              | Tormenta de Nuvens               | Cloud Tempest          | FengyunDeeper
+Unique_FengyunDeeper_Electric_ThunderTempest   | Tormenta de Trovão               | Thunder Tempest        | FengyunDeeper_Electric
+Unique_KingWhale_AquaTornado                   | Tornado de Água                  | Aqua Tornado           | KingWhale
+Unique_AmaterasuWolf_Dark_DarkCharge           | Trovão das Montanhas Ardentes    | Daring Shadowstorm     | AmaterasuWolf_Dark
+Unique_CuteMole_DiggingAttack                  | Tunelador Fuddler                | Fuddler Tunneler       | CuteMole
+Unique_NightLady_FlameNightmare                | Valsa de Chamas                  | Flame Waltz            | NightLady_Dark
+Unique_Kirin_Ice_IceTackle                     | Vendaval Gelado                  | Ice Gale Strike        | Kirin_Ice
+Unique_KingWhale_Maelstrom                     | Voragem                          | Maelstrom              | KingWhale

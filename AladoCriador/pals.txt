@@ -1,0 +1,302 @@
+# pals.txt: os 287 Pals que dá para entregar. Palworld 1.1.1
+#
+# Para achar um: abra num editor de texto e use a busca (Ctrl+F). No jogo: !pals anubis
+# Nos arquivos e na API vai o id, a primeira coluna: "especie": "Anubis". No chat vale também o nome em português ou inglês.
+# O alfa não está aqui: escreva a espécie e peça "alfa": true.
+#
+# A última coluna são os trabalhos na base e o nível de cada um: só esses podem ser melhorados.
+#   EmitFlame fogo, Watering regar, Seeding plantar, GenerateElectricity eletricidade, Handcraft artesanato, Collection coleta,
+#   Deforest madeira, Mining mineração, OilExtraction petróleo, ProductMedicine remédios, Cool resfriamento, Transport transporte,
+#   MonsterFarm fazenda
+#
+# O módulo lê esta lista. Saiu um Pal novo? Acrescente a linha dele e use !palrecarregar.
+#
+# id | português | inglês | trabalhos
+
+DomeArmorDragon         | Aegidron                   | Aegidron                   | Mining 8
+ClioneTwins             | Amione                     | Amione                     | Watering 1, Handcraft 2, Transport 1
+Anubis                  | Anubis                     | Anubis                     | Handcraft 6, Mining 6, Transport 4
+FlameBuffalo            | Arsox                      | Arsox                      | EmitFlame 3, Deforest 2
+BlackMetalDragon        | Astegon                    | Astegon                    | Handcraft 3, Mining 7
+BlueThunderHorse        | Azurmane                   | Azurmane                   | GenerateElectricity 5
+BlueDragon              | Azurobe                    | Azurobe                    | Watering 4
+BlueDragon_Ice          | Azurobe Cryst              | Azurobe Cryst              | Cool 4
+OniGhostGirl            | Bakemi                     | Bakemi                     | Handcraft 3, ProductMedicine 4, Transport 2
+SnowTigerBeastman       | Bastigor                   | Bastigor                   | Deforest 6, Mining 5, Cool 8
+ThunderBird             | Beakon                     | Beakon                     | GenerateElectricity 4, Collection 2, Transport 5
+ThunderBird_Ice         | Beakon Cryst               | Beakon Cryst               | Collection 2, Cool 5, Transport 5
+SoldierBee              | Beegarde                   | Beegarde                   | Seeding 2, Handcraft 2, Collection 3, Deforest 2, ProductMedicine 2, Transport 2, MonsterFarm 3
+NightLady               | Bellanoir                  | Bellanoir                  | Handcraft 5, ProductMedicine 5, Transport 4
+NightLady_Dark          | Bellanoir Libero           | Bellanoir Libero           | Handcraft 6, ProductMedicine 7, Transport 4
+KingBahamut             | Blazamut                   | Blazamut                   | EmitFlame 6, Mining 7
+KingBahamut_Dragon      | Blazamut Ryu               | Blazamut Ryu               | EmitFlame 6, Mining 7
+Manticore               | Blazehowl                  | Blazehowl                  | EmitFlame 5, Deforest 3
+Manticore_Dark          | Blazehowl Noct             | Blazehowl Noct             | EmitFlame 5, Deforest 3
+Plesiosaur              | Braloha                    | Braloha                    | Seeding 5, Collection 5, Mining 3
+LittleBriarRose         | Bristla                    | Bristla                    | Seeding 2, Handcraft 2, Collection 2, ProductMedicine 2, Transport 1
+SakuraSaurus            | Broncherry                 | Broncherry                 | Seeding 5
+SakuraSaurus_Water      | Broncherry Aqua            | Broncherry Aqua            | Watering 5
+SumoDog                 | Bulldosu                   | Bulldosu                   | Mining 4, Transport 3
+Ronin                   | Bushi                      | Bushi                      | EmitFlame 2, Handcraft 2, Collection 1, Deforest 3, Transport 2
+Ronin_Dark              | Bushi Noct                 | Bushi Noct                 | EmitFlame 2, Handcraft 2, Collection 1, Deforest 5, Transport 2
+BerryGoat               | Caprity                    | Caprity                    | Seeding 2, MonsterFarm 1
+BerryGoat_Dark          | Caprity Noct               | Caprity Noct               | Seeding 2, MonsterFarm 1
+VenusFlytrap            | Carnibora                  | Carnibora                  | Seeding 6, Handcraft 4, Collection 4, Transport 2
+PinkCat                 | Cattiva                    | Cattiva                    | Handcraft 1, Collection 1, Mining 1, Transport 1
+DarkCrow                | Cawgnito                   | Cawgnito                   | Deforest 2, MonsterFarm 1
+FlyingManta             | Celaray                    | Celaray                    | Watering 1, Transport 1
+FlyingManta_Thunder     | Celaray Lux                | Celaray Lux                | Watering 1, GenerateElectricity 2, Transport 1
+WhiteDeer               | Celesdir                   | Celesdir                   | Collection 4, Deforest 7
+WhiteDeer_Dark          | Celesdir Noct              | Celesdir Noct              | Collection 4, Deforest 8
+ChickenPal              | Chikipi                    | Chikipi                    | Collection 1, MonsterFarm 1
+ChickenPal_Gold         | Chikipi (ChickenPal_Gold)  | Chikipi (ChickenPal_Gold)  | MonsterFarm 1
+WeaselDragon            | Chillet                    | Chillet                    | Collection 1, Cool 2
+WeaselDragon_Fire       | Chillet Ignis              | Chillet Ignis              | EmitFlame 4, Collection 3
+CuteButterfly           | Cinnamoth                  | Cinnamoth                  | Seeding 2, Collection 2, ProductMedicine 2
+CloverFairy             | Clovee                     | Clovee                     | Seeding 1, Collection 1
+WoolFox                 | Cremis                     | Cremis                     | Collection 1, MonsterFarm 2
+KendoFrog               | Croajiro                   | Croajiro                   | Watering 1, Handcraft 1, Collection 1, Transport 1
+KendoFrog_Dark          | Croajiro Noct              | Croajiro Noct              | Watering 1, Handcraft 2, Collection 1, Transport 1
+WhiteTiger              | Cryolinx                   | Cryolinx                   | Handcraft 3, Deforest 4, Cool 4, Transport 4
+WhiteTiger_Ground       | Cryolinx Terra             | Cryolinx Terra             | Handcraft 2, Deforest 6, Mining 5, Transport 4
+DreamDemon              | Daedream                   | Daedream                   | Handcraft 1, Collection 1, Transport 1
+FlowerPrince            | Dandilord                  | Dandilord                  | Seeding 8, Handcraft 6, Collection 5, ProductMedicine 6, Transport 3
+FeatherOstrich          | Dazemu                     | Dazemu                     | Collection 2
+RaijinDaughter          | Dazzi                      | Dazzi                      | GenerateElectricity 3, Handcraft 2, Transport 2
+RaijinDaughter_Water    | Dazzi Noct                 | Dazzi Noct                 | GenerateElectricity 1, Handcraft 1, ProductMedicine 1, Transport 2
+NegativeKoala           | Depresso                   | Depresso                   | Handcraft 1, Mining 1, Transport 1, MonsterFarm 1
+DrillGame               | Digtoise                   | Digtoise                   | Mining 4
+FlowerDinosaur          | Dinossom                   | Dinossom                   | Seeding 3, Deforest 3
+FlowerDinosaur_Electric | Dinossom Lux               | Dinossom Lux               | GenerateElectricity 3, Deforest 4
+Garm                    | Direhowl                   | Direhowl                   | Collection 1
+SifuDog                 | Dogen                      | Dogen                      | Handcraft 4, Collection 3, Deforest 3, ProductMedicine 2, Transport 3
+GrassGolem              | Dualith                    | Dualith                    | Seeding 3, Collection 3, Deforest 5, Mining 6, Transport 6
+GrassGolem_Dark         | Dualith Noct               | Dualith Noct               | Seeding 3, Collection 3, Deforest 5, Mining 6, Transport 6
+LazyCatfish             | Dumud                      | Dumud                      | Watering 2, Mining 2, Transport 1, MonsterFarm 1
+LazyCatfish_Gold        | Dumud Gild                 | Dumud Gild                 | Watering 2, Mining 2, Transport 1, MonsterFarm 4
+ClownRabbit             | Dupin                      | Dupin                      | EmitFlame 7, Handcraft 5, ProductMedicine 4, Transport 2
+ThunderFluffyBird       | Dynamoff                   | Dynamoff                   | GenerateElectricity 6, Collection 3, Transport 3
+GhostDragon             | Eidrolon                   | Eidrolon                   | Transport 6
+GhostDragon_Fire        | Eidrolon Ignis             | Eidrolon Ignis             | EmitFlame 6, Transport 6
+Deer                    | Eikthyrdeer                | Eikthyrdeer                | Deforest 2
+Deer_Ground             | Eikthyrdeer Terra          | Eikthyrdeer Terra          | Deforest 2
+GrassMinotaur           | Elgrove                    | Elgrove                    | Seeding 3, Collection 2, Deforest 3, Mining 2, Transport 3
+GrassMinotaur_Ice       | Elgrove Cryst              | Elgrove Cryst              | Deforest 3, Mining 3, Cool 5, Transport 3
+QueenBee                | Elizabee                   | Elizabee                   | Seeding 4, Handcraft 4, Collection 4, Deforest 3, ProductMedicine 4
+FairyDragon             | Elphidran                  | Elphidran                  | Deforest 3
+FairyDragon_Water       | Elphidran Aqua             | Elphidran Aqua             | Watering 4, Deforest 3
+Horus                   | Faleris                    | Faleris                    | EmitFlame 6, Transport 3
+Horus_Water             | Faleris Aqua               | Faleris Aqua               | Watering 6, Transport 5
+CatVampire              | Felbat                     | Felbat                     | ProductMedicine 3
+FengyunDeeper           | Fenglope                   | Fenglope                   | Deforest 3
+FengyunDeeper_Electric  | Fenglope Lux               | Fenglope Lux               | GenerateElectricity 5, Deforest 4
+StuffedShark            | Finsider                   | Finsider                   | Watering 2, Transport 1
+StuffedShark_Fire       | Finsider Ignis             | Finsider Ignis             | EmitFlame 2, Watering 2, Transport 1
+LavaGirl                | Flambelle                  | Flambelle                  | EmitFlame 1, Handcraft 1, Transport 1, MonsterFarm 1
+FoxExorcist             | Flaracle                   | Flaracle                   | EmitFlame 7, Handcraft 6, Transport 2
+FlowerRabbit            | Flopie                     | Flopie                     | Seeding 2, Handcraft 2, Collection 2, ProductMedicine 1, Transport 1
+IceFox                  | Foxcicle                   | Foxcicle                   | Cool 4, MonsterFarm 3
+Kitsunebi               | Foxparks                   | Foxparks                   | EmitFlame 1
+Kitsunebi_Ice           | Foxparks Cryst             | Foxparks Cryst             | Cool 2
+IceHorse                | Frostallion                | Frostallion                | Cool 7
+IceHorse_Dark           | Frostallion Noct           | Frostallion Noct           | Collection 7
+SnowPeafowl             | Frostplume                 | Frostplume                 | Collection 2, Cool 4
+BluePlatypus            | Fuack                      | Fuack                      | Watering 1, Handcraft 1, Transport 1
+BluePlatypus_Fire       | Fuack Ignis                | Fuack Ignis                | EmitFlame 2, Watering 2, Handcraft 1, Transport 1
+CuteMole                | Fuddler                    | Fuddler                    | Handcraft 1, Mining 1, Transport 1
+Eagle                   | Galeclaw                   | Galeclaw                   | Collection 2
+GhostAnglerfish         | Ghangler                   | Ghangler                   | Watering 5, Transport 2
+GhostAnglerfish_Fire    | Ghangler Ignis             | Ghangler Ignis             | EmitFlame 5, Watering 5, Transport 2
+GoldenHorse             | Gildane                    | Gildane                    | Collection 5
+MummyPal                | Gildra                     | Gildra                     | Handcraft 5, ProductMedicine 4, Transport 2
+OctopusGirl             | Gloopie                    | Gloopie                    | Watering 2, Handcraft 2, Transport 2
+OctopusGirl_Neutral     | Gloopie Primo              | Gloopie Primo              | Watering 2, Handcraft 2, Transport 2
+SharkKid                | Gobfin                     | Gobfin                     | Watering 2, Handcraft 2, Transport 1
+SharkKid_Fire           | Gobfin Ignis               | Gobfin Ignis               | EmitFlame 2, Handcraft 2, Transport 1
+Gorilla                 | Gorirat                    | Gorirat                    | Handcraft 2, Deforest 3, Transport 3
+Gorilla_Ground          | Gorirat Terra              | Gorirat Terra              | Handcraft 2, Mining 3, Transport 3
+NaughtyCat              | Grintale                   | Grintale                   | Collection 3
+ElecPanda               | Grizzbolt                  | Grizzbolt                  | GenerateElectricity 5, Handcraft 4, Deforest 3, Transport 5
+PlantSlime              | Gumoss                     | Gumoss                     | Seeding 1
+PlantSlime_Flower       | Gumoss (PlantSlime_Flower) | Gumoss (PlantSlime_Flower) | Seeding 1
+LegendDeer              | Hartalis                   | Hartalis                   | Collection 7, Deforest 7
+HadesBird               | Helzephyr                  | Helzephyr                  | Transport 4
+HadesBird_Electric      | Helzephyr Lux              | Helzephyr Lux              | GenerateElectricity 4, Transport 5
+LeafMomonga             | Herbil                     | Herbil                     | Seeding 1, Collection 1, Transport 1
+WizardOwl               | Hoocrates                  | Hoocrates                  | Collection 1
+HoodGhost               | Hoodle                     | Hoodle                     | Handcraft 1, Transport 1
+IceWitch                | Icelyn                     | Icelyn                     | Handcraft 5, ProductMedicine 4, Cool 5, Transport 2
+Baphomet                | Incineram                  | Incineram                  | EmitFlame 3, Handcraft 2, Mining 3, Transport 2
+Baphomet_Dark           | Incineram Noct             | Incineram Noct             | Handcraft 3, Mining 4, Transport 3
+JellyfishFairy          | Jelliette                  | Jelliette                  | Watering 2, Handcraft 1, Transport 1
+JellyfishGhost          | Jellroy                    | Jellroy                    | Watering 2, Handcraft 1, ProductMedicine 1, Transport 1
+JetDragon               | Jetragon                   | Jetragon                   | Collection 8
+Hedgehog                | Jolthog                    | Jolthog                    | GenerateElectricity 1
+Hedgehog_Ice            | Jolthog Cryst              | Jolthog Cryst              | Cool 1
+Umihebi                 | Jormuntide                 | Jormuntide                 | Watering 7
+Umihebi_Fire            | Jormuntide Ignis           | Jormuntide Ignis           | EmitFlame 7
+CatMage                 | Katress                    | Katress                    | Handcraft 3, ProductMedicine 3, Transport 2
+CatMage_Fire            | Katress Ignis              | Katress Ignis              | EmitFlame 3, Handcraft 3, ProductMedicine 3, Transport 2
+Kelpie                  | Kelpsea                    | Kelpsea                    | Watering 1, MonsterFarm 1
+Kelpie_Fire             | Kelpsea Ignis              | Kelpsea Ignis              | EmitFlame 1, MonsterFarm 1
+SmallArmadillo          | Kikit                      | Kikit                      | Mining 1
+NegativeOctopus         | Killamari                  | Killamari                  | Watering 1, Collection 1, Transport 2
+NegativeOctopus_Neutral | Killamari Primo            | Killamari Primo            | Watering 1, Collection 1, Transport 2
+KingAlpaca              | Kingpaca                   | Kingpaca                   | Collection 2
+KingAlpaca_Ice          | Kingpaca Cryst             | Kingpaca Cryst             | Collection 2, Cool 4
+AmaterasuWolf           | Kitsun                     | Kitsun                     | EmitFlame 3
+AmaterasuWolf_Dark      | Kitsun Noct                | Kitsun Noct                | EmitFlame 4
+WingGolem               | Knocklem                   | Knocklem                   | Collection 4, Mining 7, Transport 7
+WingGolem_Fire          | Knocklem Ignis             | Knocklem Ignis             | EmitFlame 5, Mining 7, Transport 7
+SheepBall               | Lamball                    | Lamball                    | Handcraft 1, Transport 1, MonsterFarm 1
+BrownRabbit             | Lapiron                    | Lapiron                    | Handcraft 3, Collection 4, Mining 2, Transport 1
+SleeveRabbit            | Lapure                     | Lapure                     | Handcraft 6, Collection 5
+PandaGirl               | Leafan                     | Leafan                     | Seeding 3, Handcraft 3, Collection 3, Transport 2
+LizardMan               | Leezpunk                   | Leezpunk                   | Handcraft 2, Collection 1, Transport 1
+LizardMan_Fire          | Leezpunk Ignis             | Leezpunk Ignis             | EmitFlame 2, Handcraft 2, Collection 1, Transport 1
+Carbunclo               | Lifmunk                    | Lifmunk                    | Seeding 1, Handcraft 1, Collection 1, Deforest 1, ProductMedicine 1
+LanternButler           | Loomen                     | Loomen                     | EmitFlame 4, Handcraft 4, ProductMedicine 4
+Werewolf                | Loupmoon                   | Loupmoon                   | Handcraft 2
+Werewolf_Ice            | Loupmoon Cryst             | Loupmoon Cryst             | Handcraft 4, Cool 4
+PinkLizard              | Lovander                   | Lovander                   | Handcraft 3, Mining 2, ProductMedicine 3, Transport 2
+LeafPrincess            | Lullu                      | Lullu                      | Seeding 3, Handcraft 3, Collection 2, ProductMedicine 3
+Mutant                  | Lunaris                    | Lunaris                    | Handcraft 4, Collection 2, Transport 2
+LilyQueen               | Lyleen                     | Lyleen                     | Seeding 7, Handcraft 5, Collection 6, ProductMedicine 5
+LilyQueen_Dark          | Lyleen Noct                | Lyleen Noct                | Handcraft 5, Collection 6, ProductMedicine 7
+DarkFlameFox            | Majex                      | Majex                      | EmitFlame 4, Handcraft 5, ProductMedicine 3, Transport 2
+GrassMammoth            | Mammorest                  | Mammorest                  | Seeding 4, Deforest 4, Mining 4
+GrassMammoth_Ice        | Mammorest Cryst            | Mammorest Cryst            | Deforest 5, Mining 4, Cool 5
+GhostBeast              | Maraith                    | Maraith                    | Collection 4, Mining 4
+Bastet                  | Mau                        | Mau                        | Collection 1, MonsterFarm 1
+Bastet_Ice              | Mau Cryst                  | Mau Cryst                  | Cool 1, MonsterFarm 1
+Alpaca                  | Melpaca                    | Melpaca                    | MonsterFarm 2
+DarkScorpion            | Menasting                  | Menasting                  | Deforest 3, Mining 5
+DarkScorpion_Ground     | Menasting Terra            | Menasting Terra            | Deforest 3, Mining 6
+MimicDog                | Mimog                      | Mimog                      | Collection 1, Transport 2
+VolcanoDragon           | Moldron                    | Moldron                    | EmitFlame 5, Mining 5
+VolcanoDragon_Ice       | Moldron Cryst              | Moldron Cryst              | Mining 5, Cool 5
+GrassPanda              | Mossanda                   | Mossanda                   | Seeding 3, Handcraft 2, Deforest 4, Transport 4
+GrassPanda_Electric     | Mossanda Lux               | Mossanda Lux               | GenerateElectricity 4, Handcraft 3, Deforest 4, Transport 4
+CowPal                  | Mozzarina                  | Mozzarina                  | MonsterFarm 2
+FluffyBird              | Muffly                     | Muffly                     | Cool 2, Transport 1
+IceCrocodile            | Munchill                   | Munchill                   | Watering 2, Cool 3, Transport 1
+MushroomLady            | Mycora                     | Mycora                     | Seeding 6, Handcraft 4, Collection 4, ProductMedicine 6
+BlackCentaur            | Necromus                   | Necromus                   | Deforest 6, Mining 6
+CactusDoll              | Needoll                    | Needoll                    | Seeding 3, Collection 3, Transport 1
+CactusDoll_Dark         | Needoll Noct               | Needoll Noct               | Seeding 3, Collection 3, Transport 1
+PoseidonOrca            | Neptilius                  | Neptilius                  | Watering 7
+GhostRabbit             | Nitemary                   | Nitemary                   | Handcraft 4, Transport 2
+GhostRabbit_Grass       | Nitemary Botan             | Nitemary Botan             | Seeding 3, Handcraft 4, Transport 2
+HawkBird                | Nitewing                   | Nitewing                   | Collection 2
+NightFox                | Nox                        | Nox                        | Collection 1
+BadCatgirl              | Nyafia                     | Nyafia                     | Handcraft 4, Collection 4, Deforest 2, Transport 3
+MysteryMask             | Omascul                    | Omascul                    | Collection 5
+LotusDragon             | Ophydia                    | Ophydia                    | Watering 5, Seeding 7
+ThunderDragonMan        | Orserk                     | Orserk                     | GenerateElectricity 8, Handcraft 3, Transport 4
+SaintCentaur            | Paladius                   | Paladius                   | Deforest 6, Mining 6
+TropicalOstrich         | Palumba                    | Palumba                    | Seeding 4, Collection 4, Mining 5
+KingWhale               | Panthalus                  | Panthalus                  | nenhum
+Penguin                 | Pengullet                  | Pengullet                  | Watering 1, Handcraft 1, Cool 1, Transport 1
+Penguin_Electric        | Pengullet Lux              | Pengullet Lux              | Watering 1, GenerateElectricity 2, Handcraft 1, Transport 1
+CaptainPenguin          | Penking                    | Penking                    | Watering 2, Handcraft 2, Mining 3, Cool 2, Transport 3
+CaptainPenguin_Black    | Penking Lux                | Penking Lux                | Watering 2, GenerateElectricity 3, Handcraft 2, Mining 3, Transport 3
+FlowerDoll              | Petallia                   | Petallia                   | Seeding 4, Handcraft 3, Collection 3, ProductMedicine 4, Transport 2
+FlowerDoll_Fire         | Petallia Ignis             | Petallia Ignis             | EmitFlame 4, Handcraft 3, Collection 3, ProductMedicine 4, Transport 2
+RockBeast               | Pierdon                    | Pierdon                    | Mining 5
+RockBeast_Ice           | Pierdon Cryst              | Pierdon Cryst              | Mining 5, Cool 6
+IceSeal                 | Polapup                    | Polapup                    | Watering 3, Cool 4
+IceSeal_Ground          | Polapup Terra              | Polapup Terra              | Mining 4, Cool 4
+ScorpionMan             | Prixter                    | Prixter                    | Collection 2, Deforest 4, ProductMedicine 2
+ScorpionMan_Electric    | Prixter Lux                | Prixter Lux                | GenerateElectricity 3, Collection 2, Deforest 4, ProductMedicine 2
+BlueberryFairy          | Prunelia                   | Prunelia                   | Seeding 3, Handcraft 1, Collection 2, ProductMedicine 3, Transport 1
+ElecPomeranian          | Puffolt                    | Puffolt                    | GenerateElectricity 2, Transport 1
+SamuraiDog              | Pupperai                   | Pupperai                   | Collection 1, Deforest 1, Transport 1
+FireKirin               | Pyrin                      | Pyrin                      | EmitFlame 4, Deforest 2
+FireKirin_Dark          | Pyrin Noct                 | Pyrin Noct                 | EmitFlame 4, Deforest 3
+SkyDragon               | Quivern                    | Quivern                    | Handcraft 2, Collection 3, Mining 4, Transport 5
+SkyDragon_Grass         | Quivern Botan              | Quivern Botan              | Seeding 5, Handcraft 2, Collection 4, Mining 3, Transport 4
+RedArmorBird            | Ragnahawk                  | Ragnahawk                  | EmitFlame 4, Transport 5
+ThunderDog              | Rayhound                   | Rayhound                   | GenerateElectricity 4
+ThunderDog_Ice          | Rayhound Cryst             | Rayhound Cryst             | Cool 3
+IceDeer                 | Reindrix                   | Reindrix                   | Deforest 3, Cool 3
+LazyDragon              | Relaxaurus                 | Relaxaurus                 | Watering 3, Transport 3
+LazyDragon_Electric     | Relaxaurus Lux             | Relaxaurus Lux             | GenerateElectricity 4, Transport 3
+KabukiMan               | Renjishi                   | Renjishi                   | EmitFlame 8, Handcraft 6, Collection 5, Transport 5
+VolcanicMonster         | Reptyro                    | Reptyro                    | EmitFlame 5, Mining 5
+VolcanicMonster_Ice     | Reptyro Cryst              | Reptyro Cryst              | Mining 5, Cool 5
+PinkRabbit              | Ribbuny                    | Ribbuny                    | Handcraft 1, Collection 1, Transport 1
+PinkRabbit_Grass        | Ribbuny Botan              | Ribbuny Botan              | Seeding 2, Handcraft 2, Collection 2, Transport 1
+RobinHood               | Robinquill                 | Robinquill                 | Seeding 2, Handcraft 3, Collection 3, Deforest 2, ProductMedicine 1, Transport 2
+RobinHood_Ground        | Robinquill Terra           | Robinquill Terra           | Handcraft 3, Collection 3, Deforest 2, ProductMedicine 2, Transport 2
+FlameBambi              | Rooby                      | Rooby                      | EmitFlame 1, MonsterFarm 1
+ThiefBird               | Roujay                     | Roujay                     | Collection 5, Transport 5
+Boar                    | Rushoar                    | Rushoar                    | Mining 1
+Sekhmet                 | Sekhmet                    | Sekhmet                    | Handcraft 6, Mining 3, Transport 2
+MoonQueen               | Selyne                     | Selyne                     | Handcraft 7, ProductMedicine 6, Transport 3
+BlackGriffon            | Shadowbeak                 | Shadowbeak                 | Collection 2
+BlueSkyDragon           | Shaolong                   | Shaolong                   | Watering 8, Collection 5
+MushroomDragon          | Shroomer                   | Shroomer                   | Seeding 3, Handcraft 2, Collection 3, Deforest 2, MonsterFarm 3
+MushroomDragon_Dark     | Shroomer Noct              | Shroomer Noct              | Seeding 3, Handcraft 3, Collection 3, Deforest 2
+WhiteMoth               | Sibelyx                    | Sibelyx                    | ProductMedicine 3, Cool 3, MonsterFarm 3
+WhiteMoth_Neutral       | Sibelyx Primo              | Sibelyx Primo              | ProductMedicine 3, MonsterFarm 4
+Mothman                 | Silvance                   | Silvance                   | Seeding 6, Handcraft 6, Collection 4, ProductMedicine 8, Transport 2
+WhiteShieldDragon       | Silvegis                   | Silvegis                   | Deforest 6
+SwordCutlassfish        | Skutlass                   | Skutlass                   | Watering 4, Collection 1, Deforest 4
+SwordCutlassfish_Fire   | Skutlass Ignis             | Skutlass Ignis             | EmitFlame 3, Watering 2, Collection 2, Deforest 3
+ElecLizard              | Slowatt                    | Slowatt                    | GenerateElectricity 3
+BlackPuppy              | Smokie                     | Smokie                     | Collection 2
+BlackPuppy_Ice          | Smokie Cryst               | Smokie Cryst               | Collection 2, Cool 2
+ElecSnail               | Snock                      | Snock                      | GenerateElectricity 4
+ElecSnail_Ground        | Snock Terra                | Snock Terra                | GenerateElectricity 4
+SmallYeti               | Snugloo                    | Snugloo                    | Handcraft 2, Mining 3, Cool 3, Transport 2
+MonochromeQueen         | Solenne                    | Solenne                    | Handcraft 8, Collection 4, Transport 2
+KingSunfish             | Solmora                    | Solmora                    | Watering 4
+KingSunfish_Thunder     | Solmora Lux                | Solmora Lux                | Watering 4, GenerateElectricity 6
+CandleGhost             | Sootseer                   | Sootseer                   | EmitFlame 3, Handcraft 3, Collection 2, Mining 3, MonsterFarm 2
+DandelionGirl           | Souffline                  | Souffline                  | Seeding 2, Transport 2
+ElecCat                 | Sparkit                    | Sparkit                    | GenerateElectricity 1, Handcraft 1, Transport 1, MonsterFarm 1
+GrimGirl                | Splatterina                | Splatterina                | Handcraft 6, Deforest 3, ProductMedicine 5, Transport 2
+NightBlueHorse          | Starryon                   | Starryon                   | Collection 5
+NightBlueHorse_Neutral  | Starryon Primo             | Starryon Primo             | Collection 7
+Serpent                 | Surfent                    | Surfent                    | Watering 3, MonsterFarm 2
+Serpent_Ground          | Surfent Terra              | Surfent Terra              | Collection 3
+Suzaku                  | Suzaku                     | Suzaku                     | EmitFlame 5
+Suzaku_Water            | Suzaku Aqua                | Suzaku Aqua                | Watering 6
+MopBaby                 | Swee                       | Swee                       | Collection 1, Cool 1
+MopKing                 | Sweepa                     | Sweepa                     | Collection 2, Cool 3
+Monkey                  | Tanzee                     | Tanzee                     | Seeding 1, Handcraft 1, Collection 1, Deforest 1, Transport 1
+Monkey_Fire             | Tanzee Ignis               | Tanzee Ignis               | EmitFlame 1, Handcraft 1, Deforest 1, Transport 1
+PurpleSpider            | Tarantriss                 | Tarantriss                 | Handcraft 3, Collection 3, ProductMedicine 2, Transport 2
+Ganesha                 | Teafant                    | Teafant                    | Watering 1
+CubeTurtle              | Tetroise                   | Tetroise                   | Mining 4
+CubeTurtle_Neutral      | Tetroise Primo             | Tetroise Primo             | Mining 6
+ColorfulBird            | Tocotoco                   | Tocotoco                   | Collection 1
+CatBat                  | Tombat                     | Tombat                     | Collection 2, Mining 3, Transport 2
+RedFlowerBird           | Tropicaw                   | Tropicaw                   | Seeding 5, Collection 5
+TentacleTurtle          | Turtacle                   | Turtacle                   | Watering 2, Mining 1, Transport 1
+TentacleTurtle_Ground   | Turtacle Terra             | Turtacle Terra             | Watering 2, Mining 3, Transport 1
+Kirin                   | Univolt                    | Univolt                    | GenerateElectricity 3, Deforest 1
+Kirin_Ice               | Univolt Cryst              | Univolt Cryst              | Deforest 3, Cool 6
+VioletFairy             | Vaelet                     | Vaelet                     | Seeding 3, Handcraft 3, Collection 3, ProductMedicine 3, Transport 2, MonsterFarm 2
+LongCat                 | Valentail                  | Valentail                  | Collection 2
+BirdDragon              | Vanwyrm                    | Vanwyrm                    | EmitFlame 2, Transport 3
+BirdDragon_Ice          | Vanwyrm Cryst              | Vanwyrm Cryst              | Cool 2, Transport 3
+SnakeGirl               | Venusa                     | Venusa                     | Handcraft 6, Collection 6, ProductMedicine 5, Transport 2
+GrassRabbitMan          | Verdash                    | Verdash                    | Seeding 4, Handcraft 5, Collection 5, Deforest 3, Transport 3
+CuteFox                 | Vixy                       | Vixy                       | Collection 1, MonsterFarm 1
+HerculesBeetle          | Warsect                    | Warsect                    | Seeding 3, Handcraft 3, Deforest 4, Transport 5
+HerculesBeetle_Ground   | Warsect Terra              | Warsect Terra              | Handcraft 2, Mining 5, Transport 5
+IceNarwhal              | Whalaska                   | Whalaska                   | Watering 5, Cool 6
+IceNarwhal_Fire         | Whalaska Ignis             | Whalaska Ignis             | EmitFlame 5, Cool 6
+GhostBlackCat           | Wispaw                     | Wispaw                     | Handcraft 2, Deforest 1, ProductMedicine 1, Transport 1
+MoonChild               | Wistella                   | Wistella                   | Handcraft 6, ProductMedicine 6, Transport 1
+FoxMage                 | Wixen                      | Wixen                      | EmitFlame 3, Handcraft 3, Transport 2
+FoxMage_Dark            | Wixen Noct                 | Wixen Noct                 | EmitFlame 4, Handcraft 4, Transport 2
+SweetsSheep             | Woolipop                   | Woolipop                   | MonsterFarm 1
+SweetsSheep_Ground      | Woolipop Terra             | Woolipop Terra             | MonsterFarm 1
+Yeti                    | Wumpo                      | Wumpo                      | Handcraft 3, Deforest 5, Cool 5, Transport 6
+Yeti_Grass              | Wumpo Botan                | Wumpo Botan                | Seeding 3, Handcraft 3, Deforest 5, Transport 6
+WhiteAlienDragon        | Xenogard                   | Xenogard                   | Mining 4
+DarkMechaDragon         | Xenolord                   | Xenolord                   | Collection 2
+DarkAlien               | Xenovader                  | Xenovader                  | Deforest 3, Transport 2
+GuardianDog             | Yakumo                     | Yakumo                     | Collection 2

@@ -1,0 +1,6 @@
+{
+  "descricao": "Jetragon veloz",
+  "especie": "JetDragon",
+  "nivel": 50,
+  "passivas": ["Legend", "MoveSpeed_up_3", "MoveSpeed_up_2"]
+}

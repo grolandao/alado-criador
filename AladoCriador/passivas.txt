@@ -1,0 +1,139 @@
+# passivas.txt: as 132 habilidades passivas de Pal. Palworld 1.1.1
+#
+# Um Pal tem até 4. Nos arquivos e na API vai o id, a primeira coluna: "passivas": ["Legend"]. No chat vale também o nome.
+# O nível é o do jogo: de -3 (ruim) a 6; quanto maior, melhor.
+#
+# id | português | inglês | nível
+
+MutationPal_Babysitter               | Babá                               | Babysitter                  | 6
+MutationPal_ExplosionResist          | Blindagem Pesada                   | Heavily Armored             | 6
+MutationPal_Mutant                   | Constituição Peculiar              | Idiosyncratic               | 6
+RideJumpCount_Increase2              | Cruza-Céus                         | Sky Strider                 | 6
+MutationPal_Immortal                 | Imortalidade                       | Immortality                 | 6
+WorldTree_ATK_DEF                    | Deus da Destruição                 | God of Destruction          | 5
+WorldTree_ATK                        | Espada Sagrada de Dois Gumes       | Twin-Edged Holy Blade       | 5
+WorldTreeDragon                      | Homeostase                         | Homeostasis                 | 5
+WorldTree_CraftSpeed                 | Mão Demoníaca                      | Demon’s Hand                | 5
+WorldTree_DEF                        | Muralha de Músculos da Terra Santa | Sanctified Meat Shield      | 5
+WorldTree_Sanity                     | Sábio Ermitão                      | Hermit Sage                 | 5
+WorldTree_MoveSpeed                  | Salto Dimensional                  | Dimensional Leap            | 5
+WorldTree_FullStomach                | Viveiro da Árvore Divina           | World Tree's Bounty         | 5
+GYM_BlackGriffon_otomo               | Alteração Biológica                | Modified Organism           | 4
+CraftSpeed_up3                       | Artesão Transcendental             | Remarkable Craftsmanship    | 4
+SelfDeathAddItemDrop_up_3            | Banquete Generoso                  | Lavish Hospitality          | 4
+GYM_ThunderDragonMan_otomo           | Batida Primária                    | Prime Beat                  | 4
+Witch                                | Bruxa                              | Siren of the Void           | 4
+EternalFlame                         | Chama Eterna                       | Eternal Flame               | 4
+SorajimaBoss                         | Clara Serenidade                   | Still Waters                | 4
+ElectricBoss                         | Coração de Chamas                  | Flameheart                  | 4
+Deffence_up3                         | Corpo de Diamante                  | Diamond Body                | 4
+Rare                                 | Da sorte                           | Lucky                       | 4
+PAL_ALLAttack_up3                    | Deus Inclemente                    | Demon God                   | 4
+DesertBoss                           | Direito Extraterritorial           | Above the Law               | 4
+PAL_Sanity_Down_3                    | Espírito Inalterável               | Heart of the Immovable King | 4
+VikingBoss                           | Firme e Forte                      | Tenacity                    | 4
+GYM_MoonQueen_otomo                  | Flor Desvairada do Luar Inefável   | Lunatic Bloom               | 4
+Invader                              | Invasor                            | Invader                     | 4
+PAL_FullStomach_Down_3               | Jejuador Supremo                   | Mastery of Fasting          | 4
+SakurajimaBoss                       | Lâmina da Flor da Lua              | Moonflower Blade            | 4
+Legend                               | Lendário                           | Legend                      | 4
+RideJumpCount_Increase1              | Leveza                             | Lightfooted                 | 4
+GYM_Horus_otomo                      | Mestre do Areal                    | Lord of the Sands           | 4
+WorkSuitabilityAddRank_MonsterFarm_2 | Mestre Pecuarista                  | Ranch Master                | 4
+SnowBoss                             | Modificação Genética               | DNA Modification            | 4
+GYM_LilyQueen_otomo                  | Motivação de Afeto                 | Loving Encouragement        | 4
+Stamina_Up_3                         | Movimento Perpétuo                 | Eternal Engine              | 4
+GrassBoss                            | Passe isso pra cá!                 | Gimme That!                 | 4
+ForestBoss                           | Proteção Efetuada                  | Defender's Verdict          | 4
+SwimSpeed_up_3                       | Rei dos Surfistas                  | King of the Waves           | 4
+Salvation                            | Salvação                           | Savior                      | 4
+Nushi                                | Senhor das Águas                   | Lunker                      | 4
+SnowTigerBeastman_otomo              | Tenacidade                         | Conviction                  | 4
+GYM_ElecPanda_Otomo                  | Vamos com tudo!                    | Get 'Em!                    | 4
+Vampire                              | Vampiro                            | Vampiric                    | 4
+MoveSpeed_up_3                       | Vertiginoso                        | Swift                       | 4
+GYM_BlueSkyDragon_otomo              | Véu de Impecabilidade              | Flawless                    | 4
+ElementBoost_Normal_2_PAL            | Ascensão                           | Celestial Emperor           | 3
+MoveSpeed_up_2                       | Bom corredor                       | Runner                      | 3
+SwimSpeed_up_2                       | Bom Nadador                        | Ace Swimmer                 | 3
+PAL_ALLAttack_up2                    | Brutal                             | Ferocious                   | 3
+TrainerATK_UP_1                      | Comandante Intrépido               | Vanguard                    | 3
+Deffence_up2                         | Corpo Fechado                      | Burly Body                  | 3
+ElementBoost_Dragon_2_PAL            | Dragão Divino                      | Divine Dragon               | 3
+CraftSpeed_up2                       | Espírito artesão                   | Artisan                     | 3
+TrainerDEF_UP_1                      | Estrategista Inabalável            | Stronghold Strategist       | 3
+Test_PalEgg_HatchingSpeed_Up         | Filantropo                         | Philanthropist              | 3
+Stamina_Up_1                         | Fôlego Interminável                | Infinite Stamina            | 3
+MiniNushi                            | Imponência                         | Whopper                     | 3
+WorkSuitabilityAddRank_MonsterFarm_1 | Jovem Pecuarista                   | Farmhand                    | 3
+TrainerLogging_up1                   | Lenhador Líder                     | Logging Foreman             | 3
+SelfDeathAddItemDrop_up_2            | Mentalidade Altruísta              | Service-Minded              | 3
+PAL_FullStomach_Down_2               | Mestre da Dieta                    | Diet Lover                  | 3
+ReloadSpeedUp_Passive                | Mestre da Recarga                  | Reload Master               | 3
+TrainerMining_up1                    | Mineiro-Chefe                      | Mine Foreman                | 3
+ElementBoost_Leaf_2_PAL              | Monarca de Espíritos               | Spirit Emperor              | 3
+ElementBoost_Dark_2_PAL              | Monarca do Breu                    | Lord of the Underworld      | 3
+TrainerWorkSpeed_UP_1                | Motivador                          | Motivational Leader         | 3
+SalePrice_Up_1                       | Nobre                              | Noble                       | 3
+PlayerSP_DecreaseRate_Passive        | Prevenção de Exaustão              | Wellness Watcher            | 3
+ElementBoost_Aqua_2_PAL              | Realeza Marinha                    | Lord of the Sea             | 3
+ElementBoost_Fire_2_PAL              | Regente de Fogo                    | Flame Emperor               | 3
+ElementBoost_Ice_2_PAL               | Regente de Gelo                    | Ice Emperor                 | 3
+ElementBoost_Thunder_2_PAL           | Regente de Raio                    | Lord of Lightning           | 3
+ElementBoost_Earth_2_PAL             | Regente de Terra                   | Earth Emperor               | 3
+CoolTimeReduction_Up_1               | Sossegado                          | Serenity                    | 3
+AutoHPRegeneRate_Passive             | Terapeuta                          | Healing Coach               | 3
+PAL_Sanity_Down_2                    | Viciado no trabalho                | Workaholic                  | 3
+Noukin                               | Brutamontes                        | Musclehead                  | 2
+Deffence_up2_2                       | Peso Pesado                        | Heavyweight                 | 2
+ElementResist_Normal_1_PAL           | Anormal                            | Abnormal                    | 1
+ElementBoost_Leaf_1_PAL              | Aroma Verdejante                   | Fragrant Foliage            | 1
+ElementBoost_Aqua_1_PAL              | Brincando com Água                 | Hydromaniac                 | 1
+ElementBoost_Fire_1_PAL              | Brincando com Fogo                 | Pyromaniac                  | 1
+ElementBoost_Thunder_1_PAL           | Capacitor                          | Capacitor                   | 1
+Deffence_up1                         | Casca grossa                       | Hard Skin                   | 1
+ElementBoost_Dragon_1_PAL            | Casta Dracônica                    | Blood of the Dragon         | 1
+Alien                                | Célula Viva Desconhecida           | Otherworldly Cells          | 1
+PAL_FullStomach_Down_1               | Comedido                           | Dainty Eater                | 1
+PAL_oraora                           | Confrontador                       | Aggressive                  | 1
+ElementResist_Ice_1_PAL              | Corpo Quente                       | Heated Body                 | 1
+Stamina_Up_2                         | Criança Serelepe                   | Fit as a Fiddle             | 1
+ElementResist_Dark_1_PAL             | De Bem com a Vida                  | Cheery                      | 1
+CraftSpeed_up1                       | Dedicado                           | Serious                     | 1
+ElementResist_Leaf_1_PAL             | Efeito Herbicida                   | Botanical Barrier           | 1
+PAL_CorporateSlave                   | Escravo do trabalho                | Work Slave                  | 1
+ElementBoost_Earth_1_PAL             | Força da Terra                     | Power of Gaia               | 1
+CoolTimeReduction_Up_2               | Impaciente                         | Impatient                   | 1
+ElementResist_Aqua_1_PAL             | Impermeabilização                  | Waterproof                  | 1
+Nocturnal                            | Insônia                            | Insomnia                    | 1
+ElementResist_Thunder_1_PAL          | Isolamento Elétrico                | Insulated Body              | 1
+MoveSpeed_up_1                       | Ligeiro                            | Nimble                      | 1
+SalePrice_Up_2                       | Linhagem Distinta                  | Fine Furs                   | 1
+PAL_masochist                        | Masoquista                         | Masochist                   | 1
+ElementResist_Dragon_1_PAL           | Matador de Dragões                 | Dragonkiller                | 1
+SwimSpeed_up_1                       | Nado Gracioso                      | Sleek Stroke                | 1
+PAL_ALLAttack_up1                    | Ousado                             | Brave                       | 1
+PAL_Sanity_Down_1                    | Pensamento positivo                | Positive Thinker            | 1
+PAL_conceited                        | Presunçoso                         | Conceited                   | 1
+ElementResist_Earth_1_PAL            | Reforço Antissísmico               | Earthquake Resistant        | 1
+PAL_sadist                           | Sádico                             | Sadist                      | 1
+ElementBoost_Ice_1_PAL               | Sangue Frio                        | Coldblooded                 | 1
+ElementBoost_Normal_1_PAL            | Território do Nada                 | Spirit of Zen               | 1
+ElementResist_Fire_1_PAL             | Um Bom Bronzeado                   | Suntan Lover                | 1
+ElementBoost_Dark_1_PAL              | Véu de Escuridão                   | Veil of Darkness            | 1
+PAL_rude                             | Violento                           | Hooligan                    | 1
+NonKilling                           | Clemência                          | Mercy Hit                   | -1
+PAL_FullStomach_Up_1                 | Comilão                            | Glutton                     | -1
+Deffence_down1                       | Delicado                           | Downtrodden                 | -1
+SalePrice_Down_1                     | Deplorável                         | Shabby                      | -1
+CraftSpeed_down1                     | Desajeitado                        | Clumsy                      | -1
+Stamina_Down_1                       | Enfurnado                          | Sickly                      | -1
+PAL_ALLAttack_down1                  | Medroso                            | Coward                      | -1
+PAL_Sanity_Up_1                      | Mente instável                     | Unstable                    | -1
+NightOwl                             | Notivaguismo                       | Night Owl                   | -1
+CoolTimeReduction_Down_1             | Relaxado                           | Easygoing                   | -1
+PAL_FullStomach_Up_2                 | Saco sem fundo                     | Bottomless Stomach          | -2
+PAL_Sanity_Up_2                      | Tendência suicida                  | Destructive                 | -2
+PAL_ALLAttack_down2                  | Pusilânime                         | Pacifist                    | -3
+Deffence_down2                       | Quebradiço                         | Brittle                     | -3
+CraftSpeed_down2                     | Tendência ao ócio                  | Slacker                     | -3

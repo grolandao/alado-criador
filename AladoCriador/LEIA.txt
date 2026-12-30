@@ -1,0 +1,30 @@
+alado-criador 1.0.0, para o servidor dedicado de Palworld 1.1.1 no Linux.
+Precisa do alado-ue4ss, do alado-core e do alado-comandos: https://github.com/grolandao/alado-comandos
+
+INSTALAR
+  1. Pare o servidor.
+  2. Copie esta pasta AladoCriador inteira para Pal/Binaries/Linux/ue4ss/Mods/ (ao lado da AladoCore)
+  3. Em AladoCore/modulos.json, acrescente o nome na lista:  "modulos": [ "AladoComandos", "AladoCriador" ]
+  4. Ligue o servidor. O UE4SS.log mostra: [alado] criador: 4 modelos prontos
+
+COMANDOS (só admin)
+  !darpal jogador trabalhador                     dá o Pal do arquivo modelos/trabalhador.json
+  !darpal jogador trabalhador nv 80 calado        o mesmo, no nível 80 e sem avisar o jogador
+  !darpal jogador Anubis nv 60, alfa, iv 100      montado na hora
+  !pals                                           os modelos e a fila
+  !pals anubis                                    procura Pal, passiva e golpe, e mostra o id
+  !palcancelar p12                                tira da fila
+  !palrepetir p12                                 tenta de novo uma entrega que falhou
+  !palrecarregar                                  lê os arquivos de novo, sem reiniciar
+
+CRIAR UM MODELO
+  Copie modelos/_modelo.json com outro nome, mude o que quiser e digite !palrecarregar no jogo.
+  Espécie, passiva e golpe vão pelo id: a primeira coluna de pals.txt, passivas.txt e golpes.txt.
+
+AVISOS NO JOGO
+  Em config.json, "aviso" (para quem recebe) e "anuncio" (para todos). Cada modelo também pode ter os seus.
+
+ATUALIZAR
+  Copie só o modulo.so, o pals.txt, o passivas.txt e o golpes.txt. A pasta modelos, o config.json e a pasta dados são seus.
+
+Documentação e código: https://github.com/grolandao/alado-criador

@@ -1,0 +1,36 @@
+// AladoCriador: as opções gerais. Cada Pal pronto é um arquivo da pasta modelos/. Mudou? Digite !palrecarregar no jogo.
+{
+  // Como avisar quem recebeu: "canto" (da tela), "janela" ou "nao". O modelo pode ter o próprio "aviso", e a loja também escolhe
+  "aviso": "canto",
+
+  // Contar para todo mundo que alguém recebeu: "tela", "chat" ou "nao"
+  "anuncio": "nao",
+
+  // Dizer ao jogador por que o Pal ainda não chegou: "desmonte" ou "sua caixa está cheia"
+  "avisar_espera": true,
+
+  // true = quem está fora do jogo recebe quando entrar. false = o pedido é recusado e a loja tenta depois
+  "esperar_offline": true,
+
+  // Quanto esperar depois que a pessoa entra, morre ou se teleporta ("5s" a "10min")
+  "espera": "20s",
+
+  // Quantas vezes tentar, se o jogo não criar ou não entregar o Pal (1 a 10)
+  "tentativas": 3,
+
+  // Por quanto tempo lembrar das entregas feitas ("1d" a "3650d", ou "sempre"). Dentro desse prazo, repetir uma compra não entrega de novo
+  "historico": "90d",
+
+  // O que os jogadores leem. {pal}, {onde}, {nome} (quem recebeu) e {de} (quem deu) são trocados na hora
+  "textos": {
+    "recebeu": "Você recebeu {pal}! {onde}",
+    "recebeu_de": "{de} te deu {pal}! {onde}",
+    "no_time": "Está no seu time.",
+    "na_caixa": "Está na caixa de Pals, página {pagina}.",
+    "desmonte": "Desmonte para receber {pal}.",
+    "cheio": "Sua caixa de Pals está cheia. Libere uma vaga para receber {pal}.",
+    "falhou": "Não consegui entregar {pal}. Fale com um admin: entrega {entrega}.",
+    "anuncio": "{nome} recebeu {pal}!",
+    "titulo": "Criador de Pals"
+  }
+}

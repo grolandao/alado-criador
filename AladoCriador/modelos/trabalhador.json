@@ -1,0 +1,9 @@
+{
+  "descricao": "Anubis para a base: 4 estrelas e trabalho 8",
+  "especie": "Anubis",
+  "nivel": 50,
+  "estrelas": 4,
+  "almas": { "trabalho": 10 },
+  "passivas": ["CraftSpeed_up3", "CraftSpeed_up2", "PAL_Sanity_Down_2"],
+  "trabalho_todos": 8
+}

@@ -1,0 +1,9 @@
+{
+  "descricao": "Shadowbeak de combate, com golpes escolhidos",
+  "especie": "BlackGriffon",
+  "nivel": 60,
+  "estrelas": 4,
+  "talentos": { "vida": 100, "ataque": 100, "defesa": 100 },
+  "passivas": ["Legend", "PAL_ALLAttack_up2", "Noukin"],
+  "golpes": ["Unique_BlackGriffon_TackleLaser", "DarkLaser", "Apocalypse"]
+}
